@@ -1,16 +1,34 @@
-# Guilherme Zuriel — Software Developer
+# Hi, I'm Guilherme 👋
 
+**Backend Software Engineer** · Java · Spring Boot · Go · Microservices
 
-I am a fullstack developer with solid experience in both backend and frontend development, focused on scalable solutions, automation, and distributed systems. I am passionate about writing clean, efficient, and high-quality code.
+Backend-focused engineer with **3+ years** building and evolving Java systems, from corporate ERPs to microservices for a large wholesale e-commerce platform. I care about clean domain modeling, testable architecture and systems that are easy to evolve.
 
---- 
+- 💼 **Now:** Mid-Level Java Developer at **Grupo Landor**, working on Tenda Atacado's e-commerce microservices (Java 21, Spring Boot, Go, PostgreSQL, Redis, Docker)
+- 🏗️ **Focus:** modernizing legacy flows with Hexagonal / Clean Architecture and covering services with integration tests (Testcontainers)
+- 🚀 **Highlight:** automated the daily import of ~50 promotional campaigns from the client's promotions platform (Smarket) into the e-commerce with a nightly batch job that runs in ~10 min, replacing an estimated ~4h/day of manual data entry and bringing in-store promotions online, a key part of Black Friday operations
+- 🎓 B.Sc. in Computer Science, Universidade Federal de Sergipe
+- 📫 guizuriel.dev@gmail.com · [LinkedIn](https://www.linkedin.com/in/guilherme-zuriel/) · [guilhermezuriel.tech](https://guilhermezuriel.tech)
 
 ## Tech Stack
 
-| Backend                     | Frontend          | DevOps / Infra     | Banco de Dados         |
-|----------------------------|-------------------|--------------------|-----------------------|
-| ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?logo=openjdk&logoColor=white)<br>![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?logo=spring&logoColor=white)<br>![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?logo=express&logoColor=%2361DAFB) | ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?logo=javascript&logoColor=%23F7DF1E) JavaScript<br>![React](https://img.shields.io/badge/react-%2320232a.svg?logo=react&logoColor=%2361DAFB) React<br>![Next JS](https://img.shields.io/badge/Next-black?logo=next.js&logoColor=white) Next.js<br>![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?logo=nestjs&logoColor=white) NestJS | ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?logo=amazon-aws&logoColor=white) AWS<br>![Firebase](https://img.shields.io/badge/firebase-a08021?logo=firebase&logoColor=ffcd34) Firebase | ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?logo=postgresql&logoColor=white) PostgreSQL<br>![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?logo=mongodb&logoColor=white) MongoDB<br>![Apache Cassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?logo=apache-cassandra&logoColor=white) Apache Cassandra |
+<table>
+  <tr>
+    <td width="150"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,go,nodejs,nestjs" alt="Java, Spring, Go, Node.js, NestJS" /></td>
+  </tr>
+  <tr>
+    <td><b>Data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,redis,mongodb,cassandra" alt="PostgreSQL, Redis, MongoDB, Cassandra" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud &amp; DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,aws,githubactions,linux" alt="Docker, AWS, GitHub Actions, Linux" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular" alt="TypeScript, React, Next.js, Angular" /></td>
+  </tr>
+</table>
 
-
----
-
+**Practices:** Microservices · Hexagonal Architecture · DDD · Event Storming · Integration testing (Testcontainers, JUnit) · Scrum
